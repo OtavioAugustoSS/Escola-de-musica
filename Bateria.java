@@ -9,7 +9,7 @@ public class Bateria extends Instrumento_musical {
 
     @Override
     public void tocar() {
-        System.out.println("Marcando o ritmo na " + nome + " com " + numeroPecas + " peças...");
+        System.out.println("Marcando o ritmo na " + getNome() + " com " + numeroPecas + " peças...");
         System.out.println("Boom! Tá! Boom! Tá!");
     }
 

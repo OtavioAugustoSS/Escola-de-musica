@@ -9,11 +9,13 @@ public abstract class Instrumento_musical {
 
     public abstract void tocar();
 
-    public abstract void afinar();
-
     public void afinar() {
-        System.out.printIn("Instrumento: " + nome);
-        System.out.printIn("Material: " + material);
+        System.out.println("Afinando o instrumento " + nome + "...");
+    }
+
+    public void mostrarInformacoes() {
+        System.out.println("Instrumento: " + nome);
+        System.out.println("Material: " + material);
     }
 
     public String getNome(){ return nome;

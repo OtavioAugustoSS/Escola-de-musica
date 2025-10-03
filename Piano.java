@@ -9,7 +9,7 @@ public class Piano extends Instrumento_musical {
     
     @Override
     public void tocar() {
-        System.out.println("Soando uma bela melodia no " + nome + " com " + numeroTeclas + " teclas...");
+        System.out.println("Soando uma bela melodia no " + getNome() + " com " + numeroTeclas + " teclas...");
         System.out.println("Executando uma sonata clássica.");
     }
 
