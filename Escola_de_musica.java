@@ -23,7 +23,7 @@ public class Escola_de_musica {
         }
 
         
-        System.out.println("\n--- A orquestra começa a tocar! ---");
+        System.out.println("\n--- A banda começa a tocar! ---");
         for (Instrumento_musical instrumento : banda) {
             instrumento.tocar();
             System.out.println();

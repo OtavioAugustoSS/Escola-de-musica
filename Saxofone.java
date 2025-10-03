@@ -9,7 +9,7 @@ public class Saxofone extends Instrumento_musical {
    @Override
    public void tocar() {
        System.out.println("Tocando jazz suave no " + getNome() + " do tipo " + tipo + "...");
-       System.out.println("♪ Melodia envolvente de saxofone ♪");
+       System.out.println("Melodia envolvente de saxofone");
    }
 
    @Override

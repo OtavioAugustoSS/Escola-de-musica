@@ -9,7 +9,7 @@ public class Violao extends Instrumento_musical {
     @Override
     public void tocar () {
         System.out.println("Tocando notas suaves no " + getNome() + " com " + numeroCordas + " cordas.");
-        System.out.println("Dedilhando uma melodia romântica.");
+        System.out.println("Dedilhando uma melodia romântica no violão.");
     }
 
     @Override
